@@ -2,3 +2,4 @@
 - 인자로 받은 파일의 경로는 root directive를 기준으로 찾는다. 현재 블록에 root directive가 없으면, 상위 블록의 root directive를 참조한다.
   - 마지막 인자로 받은 절대 경로를 포함한 파일 또한 root directive를 기준으로 찾는다.
 - 만약, root directive가 어디에도 존재하지 않으면 404 Not Found를 응답한다.
+- 웹 서버에서 참조할 파일이 실행 권한(x)이 없는 디렉토리에 존재하면 403 Forbidden을 응답한다.(open 시스템 콜 실패)
