@@ -1,0 +1,1 @@
+[[index directive 작동 방식]]
