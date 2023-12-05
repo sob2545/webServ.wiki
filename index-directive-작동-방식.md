@@ -1,0 +1,4 @@
+- 기본 인자 형식은 파일(e.g. `index.html`), 마지막 인자로는 절대 경로를 포함한 파일(e.g. `/test/index.html`)이 올 수 있다.
+- 인자로 받은 파일의 경로는 root directive를 기준으로 찾는다. 현재 블록에 root directive가 없으면, 상위 블록의 root directive를 참조한다.
+  - 마지막 인자로 받은 절대 경로를 포함한 파일 또한 root directive를 기준으로 찾는다.
+- 만약, root directive가 어디에도 존재하지 않으면 404 Not Found를 응답한다.
